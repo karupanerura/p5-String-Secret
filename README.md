@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/p5-String-Secret/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-String-Secret/actions)
 # NAME
 
 String::Secret - secret string wrapper to mask secret from logger
